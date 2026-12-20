@@ -1,0 +1,9 @@
+world: world
+center-x: 100000
+center-z: 100000
+size: 1000            # 1000 x 1000 blocks
+base-height: 66       # average dune height (around y 64)
+dune-amplitude: 16    # big dune height variation
+hunger-amplifier: 1   # 0 = Hunger I, 1 = Hunger II ...
+hunger-check-ticks: 20
+pregen-chunks-per-tick: 2
