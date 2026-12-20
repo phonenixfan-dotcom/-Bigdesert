@@ -1,5 +1,5 @@
 name: BigDesert
-version: 2.0.0
+version: 3.0.0
 main: dev.bigdesert.BigDesertPlugin
 api-version: '26.2'
 description: Giant dune desert with a hunger effect
